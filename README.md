@@ -6,4 +6,6 @@ Durations start only after first activation and are enforced by a separate serve
 
 Current allocation: 101 distinct tokens: 1 free trial for 1 day, 2 keys for 7 days at 30 RUB, 1 key for 30 days at 100 RUB, and 97 keys for 30 days at 300 RUB. The trial's `label` is public metadata, **not** the token itself.
 
+The signed `max_installations` policy assigns the shared trial a lifetime limit of **20 installations total**, each receiving 24 hours from its own first use. All 100 paid keys allow one installation each. Limits are enforced by the activation service; publishing this JSON alone cannot enforce seats or time.
+
 Never commit `issued-keys.csv` or `catalog-signing-private.pem`. Keep backup copies of both private files outside this repository; losing the signing key prevents authorized catalog updates, and losing the CSV prevents distributing the issued tokens.
