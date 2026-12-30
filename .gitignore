@@ -1,0 +1,8 @@
+# This repository contains only public, signed license digests.
+*.pem
+*.p12
+*.pfx
+*.key
+*issued-keys*
+*private*
+.env*
